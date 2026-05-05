@@ -1,6 +1,6 @@
 A C++ console-based application designed to manage hospital appointments efficiently using structured data handling and priority-based scheduling.
 
-The system allows users to schedule new appointments, cancel existing ones, search for appointments بسهولة, and display them based on priority (urgent cases handled first).
+The system allows users to schedule new appointments, cancel existing ones, search for appointments , and display them based on priority (urgent cases handled first).
 
 Each appointment includes essential details such as patient name, priority level, and medical department, making it suitable for simulating real-world hospital workflows.
 
